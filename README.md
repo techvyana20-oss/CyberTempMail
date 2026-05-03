@@ -22,18 +22,10 @@ Create disposable emails, receive messages, and even send emails without using G
 ## 🛠 Installation
 
 ```bash
-git clone https://github.com/your-username/Advanced-TempMail-Tool.git
-cd Advanced-TempMail-Tool
-pip install -r requirements.txt
-```
-
-Or manually:
-
-```bash
+git clone https://github.com/techvyana20-oss/CyberTempMail.git
+cd CyberTempMail
 pip install requests rich pyperclip
 ```
-
----
 
 ## ▶️ Usage
 
